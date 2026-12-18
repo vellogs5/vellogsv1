@@ -24,11 +24,11 @@ Unzip and double-click `index.html` in your browser. Use the navigation to open 
 
 ## Publish to Azure Static Web Apps
 1. Create a GitHub repository, e.g. `business-website`.
-2. Upload the **contents of this folder** to the repository root, so `index.html` is at the root.
+2. Upload the **contents of this folder** to the repository root, or configure the workflow's `app_location` to this folder.
 3. Sign in to the Azure portal with an account that has an Azure subscription.
 4. Choose **Create resource → Static Web Apps**.
 5. Plan type: **Free**; Source: **GitHub**; select your repository and `main` branch.
-6. Build preset: **Custom**. App location: `/`; API location: empty; Output location: empty.
+6. Build preset: **Custom**. For this repository, app location: `Complete Business Website Template`; API location: empty; Output location: empty. If you move the site files to the repository root, set app location to `/`.
 7. Select **Review + create → Create**. Check the GitHub Actions workflow for a successful deployment.
 8. Open the generated `azurestaticapps.net` URL from the resource Overview.
 
