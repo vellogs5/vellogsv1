@@ -1,4 +1,4 @@
-# Horizon Business Solutions: HTML/CSS Website Template
+# VELLOGS TECHNOLOGIES: HTML/CSS Website Template
 
 A responsive, multi-page demo business website. Works as a static site hosted on Azure Static Web Apps Free plan.
 
@@ -14,7 +14,7 @@ A responsive, multi-page demo business website. Works as a static site hosted on
 Unzip and double-click `index.html` in your browser. Use the navigation to open the other pages.
 
 ## Customize before publishing
-1. Replace every appearance of **Horizon Business Solutions** and **Horizon Business** with your real business name.
+1. Replace every appearance of **VELLOGS TECHNOLOGIES** and **VELLOGS TECHNOLOGIES** with your real business name.
 2. Replace the sample services, about information, location, phone number and working hours.
 3. Replace `hello@example.com` in the HTML files AND in `js/script.js` with your real email address.
 4. Replace the `+910000000000` placeholder with your phone number.
